@@ -3,25 +3,25 @@
 Welcome to **CatCodeLabs**, an independent open-source software lab built by [Voxy Lancat](https://github.com/voxylancat).
 
 ---
-# Current Projects
-## Aozora
-custom Arch Linux ISO
+## Current Projects
+### Aozora
+Custom Arch Linux ISO
 - [aoshell](https://github.com/catcodelabs/aoshell)
   - script dispatcher and management utility
 
  
-## misc
+### misc
 - [puyo](https://github.com/catcodelabs/puyo)
-  - **P**recariously **U**nified **Y**ay **O**rchestrator. A universal meta-wrapper for Arch-based Linux distros.
+  - **P**uyo **U**nifies **Y**our **O**perations. A universal meta-wrapper for Arch-based Linux distros.
  
 ---
-### Documentation on all of our projects can be found [here](https://voxy.lancat.de/ccl) (Work-in-Progess)
+#### Documentation on all of our projects can be found [here](https://voxy.lancat.de/ccl) (Work-in-Progess)
 
-### Join the Discord [here](https://discord.gg/UaahhTcXB2)
+#### Join the Discord [here](https://discord.gg/UaahhTcXB2)
 ---
 **All** CatCodeLabs projects are licensed under the GNU General Public License v3.0 (GPL-3.0). See [`LICENSE`](https://raw.githubusercontent.com/catcodelabs/.github/refs/heads/main/LICENSE) for details.
 
-# Contributing to CatCodeLabs
+## Contributing to CatCodeLabs
 
 Considering a contribution to our projects? Great! We would love to have you! Only a few things to keep in mind:
 
@@ -31,7 +31,7 @@ By submitting a Pull Request or code patch to **any** CatCodeLabs project reposi
 
 
 We do have one more large matter:
-# AI Usage at CatCodeLabs
+## AI Usage at CatCodeLabs
 We believe good software comes from people who understand, wrote, and care about the code they ship. We write the absolute majority of our code ourselves, as we find that process more engaging, more reliable for long-term maintenance, and, ultimately, more fun (which, honestly, is what all this is about).
 > We do use AI tools in limited, targeted ways as assistants, but **never** as the primary authors of our projects. We are not vibe coders, and we are determined to never be classified as such.
 ## Where we do use AI
