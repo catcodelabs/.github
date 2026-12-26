@@ -13,6 +13,9 @@ Custom Arch Linux ISO
 ### misc
 - [puyo](https://github.com/catcodelabs/puyo)
   - **P**uyo **U**nifies **Y**our **O**perations. A universal meta-wrapper for Arch-based Linux distros.
+  
+- [xbps-templates](https://github.com/catcodelabs/xbps-templates)
+  - Various templates for xbps-src on Void Linux
  
 ---
 #### Documentation on all of our projects can be found [here](https://voxy.lancat.de/ccl) (Work-in-Progess)
