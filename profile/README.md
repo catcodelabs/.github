@@ -4,13 +4,9 @@ Welcome to **CatCodeLabs**, an independent open-source software lab built by [Vo
 
 ---
 ## Current Projects
-### Aozora
-Custom Arch Linux ISO
 - [aoshell](https://github.com/catcodelabs/aoshell)
   - script dispatcher and management utility
-
- 
-### misc
+  - 
 - [puyo](https://github.com/catcodelabs/puyo)
   - **P**uyo **U**nifies **Y**our **O**perations. A universal meta-wrapper for Arch-based Linux distros.
   
